@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/hustle_village.iml" filepath="$PROJECT_DIR$/hustle_village.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/hustle_village_android.iml" filepath="$PROJECT_DIR$/android/hustle_village_android.iml" />
+    </modules>
+  </component>
+</project>
